@@ -9,3 +9,4 @@ There is no particular structure to this at the moment, rather just a collection
 
 * [[Preparing LLVM bitcode from C program]]
 * [[Creating a dg-based dump tool]]
+* [[Using LLVM-provided analyses in dg]]
