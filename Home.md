@@ -7,4 +7,5 @@ There is no particular structure to this at the moment, rather just a collection
 
 # Documented topics
 
+* [[Preparing LLVM bitcode from C program]]
 * [[Creating a dg-based dump tool]]
